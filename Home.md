@@ -4,3 +4,4 @@ Test cases:
 * Artikelsuche
 * Login
 * Logout
+* Reset password
